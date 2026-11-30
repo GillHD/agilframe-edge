@@ -1,6 +1,6 @@
 # AgilFrame Edge
 
-**Русский** · [English](README.en.md)
+**Русский** · [English](docs/en/README.md)
 
 AgilFrame Edge публикует подготовленный MP4-файл со встраиваемого Linux-устройства в SFU-комнату AgilFrame. Агент на Node.js передаёт видео и звук через FFmpeg и серверный LiveKit Ingress по RTMP или RTMPS без перекодирования. Источник воспроизводится по кругу.
 

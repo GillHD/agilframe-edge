@@ -1,6 +1,6 @@
 # AgilFrame Edge
 
-[Русский](README.md) · **English**
+[Русский](../../README.md) · **English**
 
 AgilFrame Edge publishes a prepared MP4 file from an embedded Linux device into an AgilFrame SFU room. The Node.js agent sends video and audio through FFmpeg to server-side LiveKit Ingress over RTMP or RTMPS without transcoding. The source plays in a loop.
 
@@ -45,4 +45,4 @@ AGIL_QA_MEDIAMTX_BIN=/absolute/path/to/mediamtx npm test
 
 The tests check H.264 and AAC reception, stream shutdown, and RTMPS certificate name validation. The separate Core end-to-end scenario checks decoded video and audio in a browser and confirms that the input is revoked after shutdown. [End-to-end test instructions](https://github.com/GillHD/agilframe-core/tree/main/agil/edge)
 
-[License](LICENSE) · [Notices](NOTICE) · [Contributing](CONTRIBUTING.en.md) · [Security](SECURITY.en.md)
+[License](../../LICENSE) · [Notices](../../NOTICE) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
